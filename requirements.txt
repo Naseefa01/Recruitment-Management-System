@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+mysql-connector-python
+bcrypt
+python-dotenv
+pytest
+httpx2
