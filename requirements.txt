@@ -2,6 +2,8 @@ fastapi
 uvicorn
 mysql-connector-python
 bcrypt
+python-jose[cryptography]
+python-multipart
 python-dotenv
 pytest
 httpx2
