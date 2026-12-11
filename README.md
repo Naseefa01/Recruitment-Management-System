@@ -4,6 +4,13 @@ A Recruitment Management System developed using Python, FastAPI and MySQL. The a
 
 It also includes automated API testing using Pytest to verify application functionality, authentication and error handling.
 
+### Live Deployement
+
+**Live Application :** https://recruitment-management-system-1-ifdk.onrender.com
+
+**API Documentation :** https://recruitment-management-system-1-ifdk.onrender.com/docs
+
+
 ### Features
 
 #### 1. User Authentication
@@ -119,7 +126,6 @@ The automated tests cover authentication, job management, applications, authoriz
 ### Future Improvements
 
 - Containerization using Docker.
-- Cloud deployment.
 - Additional application features and enhancements.
 
 ### Author
